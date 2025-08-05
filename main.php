@@ -11,6 +11,7 @@ use App\Repositories\BookRepository;
 $authorRepo = new AuthorRepository();
 $authors   = $authorRepo->findAll();
 
+//AUTHOR
 echo "=== Autores ===\n";
 foreach ($authors as $a) {
     printf("[%d] %s %s\n", $a->getId(), $a->getFirstName(), $a->getLastName());
@@ -19,6 +20,7 @@ foreach ($authors as $a) {
 $bookRepo = new BookRepository();
 $books    = $bookRepo->findAll();
 
+//LIBRROS
 echo "\n=== Libros ===\n";
 foreach ($books as $b) {
     printf("%s — \"%s\"\n", $b->getIsbn(), $b->getTitle());
